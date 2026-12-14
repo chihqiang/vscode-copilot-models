@@ -1,10 +1,24 @@
 [
   {
+    "id": "qwen4-max",
+    "name": "Qwen4 Max",
+    "family": "qwen",
+    "version": "4",
+    "detail": "Latest flagship model with stronger agent and multimodal capabilities",
+    "maxInputTokens": 1000000,
+    "maxOutputTokens": 64000,
+    "capabilities": {
+      "toolCalling": true,
+      "imageInput": true,
+      "thinking": true
+    }
+  },
+  {
     "id": "qwen3.8-max",
     "name": "Qwen3.8 Max",
     "family": "qwen",
     "version": "3.8",
-    "detail": "Latest flagship model with vision & language, 1M context",
+    "detail": "Flagship model with vision & language, 1M context",
     "maxInputTokens": 1000000,
     "maxOutputTokens": 64000,
     "capabilities": {

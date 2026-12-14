@@ -507,8 +507,7 @@ suite("TokenPlan Test Suite", () => {
         // duplicating the literal here.
         persisted: () =>
           [...state.values()].find((v) => Array.isArray(v)) as
-            | TokenConsumption[]
-            | undefined,
+            TokenConsumption[] | undefined,
       };
     }
 

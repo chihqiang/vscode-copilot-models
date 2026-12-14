@@ -43,6 +43,7 @@ class CopilotModelsExtension {
         uiKind: vscode.env.uiKind,
         platform: process.platform,
         arch: process.arch,
+        agentManagedWorkspace: vscode.workspace.isAgentManaged,
       });
 
       const providerModels = ProviderModels.init(builtInProviders);

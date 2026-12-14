@@ -13,5 +13,20 @@
       "thinking": true,
       "reasoningEffort": true
     }
+  },
+  {
+    "id": "deepseek-v4-pro",
+    "name": "DeepSeek V4 Pro",
+    "family": "deepseek",
+    "version": "v4",
+    "detail": "Flagship model with 1M context, stronger reasoning and coding",
+    "maxInputTokens": 1000000,
+    "maxOutputTokens": 393216,
+    "capabilities": {
+      "toolCalling": true,
+      "imageInput": false,
+      "thinking": true,
+      "reasoningEffort": true
+    }
   }
 ]

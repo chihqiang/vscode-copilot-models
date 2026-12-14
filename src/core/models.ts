@@ -73,9 +73,7 @@ export interface ModelDefinition {
  *   to be sent as `false` to turn it off.
  */
 export type ThinkingFormat =
-  | "reasoning_effort"
-  | "thinking_type"
-  | "enable_thinking";
+  "reasoning_effort" | "thinking_type" | "enable_thinking";
 
 /**
  * Provider definition — pure data describing a vendor's config and models.

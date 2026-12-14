@@ -446,8 +446,7 @@ export class VSCodeLMVisionDescriber implements VisionDescriber {
   private readonly visionModelId: string | undefined;
   private readonly visionPrompt: string;
   private readonly accessInfo:
-    | vscode.LanguageModelAccessInformation
-    | undefined;
+    vscode.LanguageModelAccessInformation | undefined;
 
   constructor(accessInfo?: vscode.LanguageModelAccessInformation) {
     const config = getConfig();
@@ -485,8 +484,7 @@ export class VSCodeLMVisionDescriber implements VisionDescriber {
       );
 
       const content: (
-        | vscode.LanguageModelTextPart
-        | vscode.LanguageModelDataPart
+        vscode.LanguageModelTextPart | vscode.LanguageModelDataPart
       )[] = [new vscode.LanguageModelTextPart(prompt), ...imageParts];
 
       const messages: vscode.LanguageModelChatMessage[] = [
@@ -907,8 +905,7 @@ function separateMessageParts(
   const otherDataParts: vscode.LanguageModelDataPart[] = [];
 
   const content = message.content as
-    | readonly vscode.LanguageModelInputPart[]
-    | undefined;
+    readonly vscode.LanguageModelInputPart[] | undefined;
 
   if (!content) {
     return { imageParts, textParts, otherDataParts };
@@ -1054,8 +1051,7 @@ export async function resolveImageMessages(
             : visionText;
 
           const content: (
-            | vscode.LanguageModelTextPart
-            | vscode.LanguageModelDataPart
+            vscode.LanguageModelTextPart | vscode.LanguageModelDataPart
           )[] = [
             new vscode.LanguageModelTextPart(combinedText),
             ...parts.otherDataParts,
