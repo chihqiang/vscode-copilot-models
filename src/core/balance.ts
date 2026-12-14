@@ -49,9 +49,7 @@ export interface ProviderBalance {
 
 /** Why a provider's balance could not be shown. */
 export type BalanceUnavailableReason =
-  | "not-supported"
-  | "not-configured"
-  | "request-failed";
+  "not-supported" | "not-configured" | "request-failed";
 
 export interface ProviderBalanceResult {
   providerId: string;

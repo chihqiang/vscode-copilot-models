@@ -2,7 +2,7 @@
   "name": "vscode-copilot-models",
   "displayName": "Copilot Models",
   "description": "Unlock third-party large model extensions for GitHub Copilot. Support DeepSeek and more LLMs.",
-  "version": "0.0.20",
+  "version": "0.0.21",
   "publisher": "chihqiang",
   "icon": "resources/icon.png",
   "repository": {
@@ -11,7 +11,8 @@
   },
   "license": "Apache-2.0",
   "engines": {
-    "vscode": "^1.120.0"
+    "vscode": "^1.150.0",
+    "node": ">=26"
   },
   "categories": [
     "AI",
@@ -278,18 +279,18 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "22.x",
-    "@types/vscode": "^1.120.0",
-    "@vscode/test-cli": "^0.0.15",
+    "@types/node": "26.x",
+    "@types/vscode": "^1.150.0",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^3.9.1",
-    "eslint": "^9.39.3",
-    "markdownlint-cli": "^0.48.0",
-    "mocha": "^11.7.5",
-    "npm-run-all2": "^8.0.4",
-    "prettier": "^3.8.3",
+    "@vscode/vsce": "^4.1.1",
+    "eslint": "^10.17.0",
+    "markdownlint-cli": "^0.50.1",
+    "mocha": "^12.0.3",
+    "npm-run-all2": "^9.1.0",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.56.1"
+    "typescript-eslint": "^8.75.0"
   },
   "dependencies": {
     "@dqbd/tiktoken": "^1.0.22"

@@ -173,8 +173,7 @@ suite("model picker information Test Suite", () => {
     const thinkingProvider = new LateBoundThinkingProvider();
     try {
       const schema = thinkingProvider.describeModel().configurationSchema as
-        | { properties?: Record<string, unknown> }
-        | undefined;
+        { properties?: Record<string, unknown> } | undefined;
 
       assert.ok(schema, "a thinking model must report a configuration schema");
       assert.deepStrictEqual(
