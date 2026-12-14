@@ -1,10 +1,26 @@
 [
   {
+    "id": "glm-5.4",
+    "name": "GLM-5.4",
+    "family": "bigmodel",
+    "version": "5.4",
+    "detail": "Latest flagship with Loop Transformer, 1M context, native multimodal vision",
+    "maxInputTokens": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": {
+      "toolCalling": true,
+      "imageInput": true,
+      "thinking": true,
+      "reasoningEffort": true,
+      "thinkingAlwaysOn": true
+    }
+  },
+  {
     "id": "glm-5.3",
     "name": "GLM-5.3",
     "family": "bigmodel",
     "version": "5.3",
-    "detail": "Latest flagship model, 1M context, thinking always enabled",
+    "detail": "Flagship model, 1M context, thinking always enabled",
     "maxInputTokens": 1000000,
     "maxOutputTokens": 131072,
     "capabilities": {
